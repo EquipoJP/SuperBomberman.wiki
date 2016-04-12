@@ -13,7 +13,7 @@ Controls:
 __TODO__:
 
 - [X] Mejorar tiempos de carga en JAR
-- [ ] Cambiar el slider del volumen para que se mueva con las teclas de dirección
+- [X] Cambiar el slider del volumen para que se mueva con las teclas de dirección
 - [ ] Añadir más opciones al juego
     - [ ] Añadir controles al juego (no modificables)
     - [ ] Añadir controles al juego (modificables)
