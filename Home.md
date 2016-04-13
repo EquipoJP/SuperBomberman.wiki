@@ -15,6 +15,6 @@ __TODO__:
 - [X] Mejorar tiempos de carga en JAR
 - [X] Cambiar el slider del volumen para que se mueva con las teclas de dirección
 - [ ] Añadir más opciones al juego
-    - [ ] Añadir controles al juego (no modificables)
+    - [X] Añadir controles al juego (no modificables)
     - [ ] Añadir controles al juego (modificables)
 - [ ] Añadir opciones al modo de juego, como número de enemigos o modos...
